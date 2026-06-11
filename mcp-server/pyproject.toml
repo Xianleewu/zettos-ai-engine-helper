@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zettos-ai-mcp"
+version = "0.1.0"
+description = "MCP server exposing the local Zettos AI Engine via the zettos_ai SDK"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=1.2",
+    "zettos-ai",
+]
+
+[tool.setuptools]
+py-modules = ["server"]
